@@ -1,0 +1,10 @@
+pandas
+numpy
+yt-dlp
+requests
+tqdm
+pyarrow
+openpyxl
+plotly
+networkx
+unidecode
