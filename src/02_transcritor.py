@@ -13,7 +13,7 @@ from datetime import datetime
 # ⚙️ CONFIGURAÇÃO
 # ==============================================================================
 PASTA_ORIGEM = os.path.join("..", "data", "raw", "Coleta_YouTube_Bruta")
-PASTA_DESTINO = os.path.join("..", "data", "raw", "Coleta_YouTube_Transcrida")
+PASTA_DESTINO = os.path.join("..", "data", "raw", "Coleta_YouTube_Transcrita")
 
 MAX_WORKERS = 5
 ANO_LIMITE_INICIO = 2003
